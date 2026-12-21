@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ELVORIA Admin</title><link rel="stylesheet" href="admin.css"></head><body>
+<section id="lg" class="lg"><form id="lf" class="card"><h1>ELVORIA</h1><p>Admin Login</p><label>Email<input type="email" id="em" required autocomplete="username"></label><label>Password<input type="password" id="pw" required autocomplete="current-password"></label><p class="er" id="le"></p><button class="b">Sign in</button></form></section>
+<section id="ap" hidden><header><b>ELVORIA Admin</b><span><a href="../index.html" target="_blank">View shop</a><button id="lo" class="b s">Logout</button></span></header>
+<main><div class="st"><div><small>Products</small><b id="s1">0</b></div><div><small>Available</small><b id="s2">0</b></div><div><small>Avg. profit / item</small><b id="s3">—</b></div></div>
+<div class="tb"><input id="qs" type="search" placeholder="Search products…"><select id="qc"><option value="">All categories</option><option value="skincare">Skincare</option><option value="accessories">Beauty Accessories</option><option value="personal-care">Personal Care</option><option value="cosmetics">Cosmetics</option></select><button id="add" class="b">+ Add Product</button></div><div id="ls"></div></main>
+<dialog id="dl"><form id="pf"><h2 id="ft">Add Product</h2>
+<label>Product name *<input id="fn" required maxlength="120"></label>
+<label>Description<textarea id="fd" rows="3" maxlength="2000"></textarea></label>
+<label>Category *<select id="fc"><option value="skincare">Skincare</option><option value="accessories">Beauty Accessories</option><option value="personal-care">Personal Care</option><option value="cosmetics">Cosmetics</option></select></label>
+<div class="g3"><label>Purchase price (PKR)<input id="fp" type="number" min="0" step="1" required></label><label>Selling price (PKR) *<input id="fs" type="number" min="1" step="1" required></label><label>Discount %<input id="fx" type="number" min="0" max="90" step="1" value="0"></label></div>
+<div class="calc" id="cc"></div>
+<label class="ck"><input id="fa" type="checkbox" checked> Available (in stock)</label>
+<label>Images (first image is the cover)<input id="fi" type="file" accept="image/*" multiple></label><div id="pv" class="pvs"></div>
+<p class="er" id="fe"></p><div class="ac"><button type="button" id="cn" class="b s">Cancel</button><button class="b" id="sv">Save Product</button></div></form></dialog></section>
+<script src="admin.js"></script></body></html>
